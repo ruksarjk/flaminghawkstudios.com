@@ -1,7 +1,8 @@
 # Flaming Hawk Studios (`flaminghawkstudios.com`)
 
-Official static website and Google Play Privacy Policy for **Flaming Hawk Studios** and the **RCC Structural Designer Suite** for Android:
+Official static website and Google Play Privacy Policies for **Flaming Hawk Studios** (offline Android mobile games and the **RCC Structural Designer Suite**):
 
 - **Home:** [https://flaminghawkstudios.com/](https://flaminghawkstudios.com/)
-- **Privacy Policy:** [https://flaminghawkstudios.com/privacy-policy.html](https://flaminghawkstudios.com/privacy-policy.html)
+- **Mobile Games Privacy Policy:** [https://flaminghawkstudios.com/games-privacy-policy.html](https://flaminghawkstudios.com/games-privacy-policy.html)
+- **RCC Suite Privacy Policy:** [https://flaminghawkstudios.com/privacy-policy.html](https://flaminghawkstudios.com/privacy-policy.html)
 - **Contact:** `privacy@flaminghawkstudios.com`
