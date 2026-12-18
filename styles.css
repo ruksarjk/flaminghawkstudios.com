@@ -517,13 +517,14 @@ a:hover {
 /* Bento Pillar Cards */
 .pillar-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
   gap: 22px;
 }
 
 .pillar-card {
   position: relative;
   overflow: hidden;
+  min-width: 0;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 20px;
@@ -732,6 +733,7 @@ code {
 .hero-icon-strip {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 8px;
   margin-top: 14px;
 }
@@ -747,12 +749,13 @@ code {
 
 .game-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
   gap: 22px;
 }
 
 .game-card {
   position: relative;
+  min-width: 0;
   background: var(--surface);
   border: 1px solid var(--border);
   border-top: 4px solid var(--game-accent, var(--flame-2));
@@ -858,4 +861,20 @@ code {
 .game-card .pkg-id {
   font-size: 0.72rem;
   word-break: break-all;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .game-card,
+  .pillar-card,
+  .showcase-card,
+  .theme-btn {
+    transition: none;
+  }
+
+  .game-card:hover,
+  .pillar-card:hover,
+  .showcase-card:hover,
+  .theme-btn:hover {
+    transform: none;
+  }
 }

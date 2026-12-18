@@ -35,12 +35,10 @@
         <span>Flaming Hawk Studios</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="./">Home</a>
-        <a href="./#games">Mobile Games</a>
         <a href="./#releases">RCC Suite</a>
-        <a href="./privacy-policy.html">RCC Privacy</a>
-        <a class="active" href="./games-privacy-policy.html">Games Privacy</a>
-        <a href="mailto:privacy@flaminghawkstudios.com">Contact</a>
+        <a href="./#games">Games</a>
+        <a class="active" href="./#privacy">Privacy</a>
+        <a href="./#contact">Contact</a>
         <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch color theme">
           <span id="themeLabel">Light Mode</span>
         </button>
@@ -53,57 +51,71 @@
       <article class="doc-card">
         <h1>Privacy Policy: Mobile Games</h1>
         <div class="meta-box">
-          <strong>Developer:</strong> Flaming Hawk Studios (<a href="https://flaminghawkstudios.com">flaminghawkstudios.com</a>)<br />
+          <strong>Developer &amp; Data Controller:</strong> Flaming Hawk Studios Ltd., United Kingdom (<a href="https://flaminghawkstudios.com">flaminghawkstudios.com</a>)<br />
           <strong>Effective Date:</strong> December 18, 2026 &nbsp;&bull;&nbsp; <strong>Last Updated:</strong> December 18, 2026<br />
-          <strong>Privacy Contact:</strong> <a href="mailto:privacy@flaminghawkstudios.com">privacy@flaminghawkstudios.com</a> &nbsp;&bull;&nbsp; <strong>Support:</strong> <a href="mailto:flaminghawkstudios@gmail.com">flaminghawkstudios@gmail.com</a>
+          <strong>Privacy Contact:</strong> <a href="mailto:privacy@flaminghawkstudios.com">privacy@flaminghawkstudios.com</a> &nbsp;&bull;&nbsp; <strong>Support:</strong> <a href="mailto:support@flaminghawkstudios.com">support@flaminghawkstudios.com</a>
         </div>
 
-        <div class="notice-card" style="margin-bottom: 24px; padding: 16px 20px;">
+        <div class="notice-card" style="margin-bottom: 18px; padding: 14px 18px;">
           <p style="margin: 0;"><strong>Looking for the RCC apps privacy policy?</strong> The existing policy for the RCC Structural Designer Suite is unchanged and available at <a href="./privacy-policy.html">Privacy Policy: RCC Structural Designer Suite</a>.</p>
         </div>
 
-        <p>This Privacy Policy applies to the Android mobile games developed by Flaming Hawk Studios:</p>
+        <div class="meta-box" style="margin-top: 0;">
+          <strong>Pre-release notice:</strong> The six games listed below are currently in development and not yet published on Google Play. This policy describes our existing local gameplay and data-handling practices together with planned Google Play Billing functionality, and will be verified and updated as needed before each game is released.
+        </div>
+
+        <p>This Privacy Policy applies to the Android mobile games developed by Flaming Hawk Studios Ltd.:</p>
         <ul class="feature-list">
           <li><strong>Greedy Dig</strong> (<code>com.flaminghawkstudios.greedydig</code>)</li>
           <li><strong>Stack Snap</strong> (<code>com.flaminghawkstudios.stacksnap</code>)</li>
-          <li><strong>Tower of Dice</strong> (<code>com.geminigames.towerofdice</code>)</li>
+          <li><strong>Tower of Dice</strong> (<code>com.flaminghawkstudios.towerofdice</code>)</li>
           <li><strong>Pocket Drift</strong> (<code>com.flaminghawkstudios.pocketdrift</code>)</li>
           <li><strong>Vault Run</strong> (<code>com.flaminghawkstudios.vaultrun</code>)</li>
           <li><strong>Hive, Inc.</strong> (<code>com.flaminghawkstudios.hiveinc</code>)</li>
         </ul>
 
         <h2>1. Offline-First Gameplay &amp; Zero Developer Tracking</h2>
-        <p>Core gameplay in all six games runs offline on your device. Flaming Hawk Studios does not operate player accounts or backend tracking servers, and does not collect, sell, or share gameplay telemetry, advertising IDs, location data, or third-party analytics. These games contain no advertising SDKs.</p>
+        <p>Core gameplay in all six games runs offline on your device. Flaming Hawk Studios Ltd. does not operate its own player accounts or backend tracking servers, and does not collect, sell, or share gameplay telemetry, advertising IDs, location data, or third-party analytics. These games contain no advertising SDKs. (Using Google Play to install games or make optional purchases involves your separate Google Play account.)</p>
 
         <h2>2. In-App Purchases (Google Play Billing)</h2>
-        <p>All six games include optional in-app purchases, processed exclusively through <strong>Google Play Billing</strong>. Flaming Hawk Studios never receives, views, or stores your payment card details, billing address, or financial account information. Payment processing, fraud prevention, purchase history, and receipts are handled directly by Google in accordance with the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and Google Play Terms of Service. Each app only checks purchase entitlement status locally through Google Play Billing to unlock or restore eligible items.</p>
+        <p>Where a game offers optional in-app purchases, they are processed by <strong>Google Play</strong>. An internet connection and an eligible Google Play account are required to complete or restore purchases. When you buy or restore an item, the game receives the product identifier, purchase token, and purchase status from Google Play and stores what you have unlocked on your device so it remains available offline. Flaming Hawk Studios Ltd. does not run a game backend server and never receives your payment card numbers or financial account passwords. Payment processing is governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and Google Play Terms of Service. We may view relevant order and transaction details through Google Play Console solely to provide purchase support and administer refunds.</p>
 
         <h2>3. Local Device Storage</h2>
-        <p>Your game progress, high scores, unlocked upgrades, settings (such as audio mute and haptics), and active-run checkpoints are stored inside each app's private on-device storage. All six games disable Android cloud backup (<code>android:allowBackup="false"</code>) and exclude local game storage from system device-transfer rules.</p>
+        <p>Your game progress, high scores, unlocked upgrades, settings (such as audio mute and haptics), and active-run checkpoints are stored inside each app's private on-device storage. All six games disable Android Auto Backup (<code>android:allowBackup="false"</code>) and exclude local app storage in their Android 12+ <code>dataExtractionRules</code> for cloud backup and device-to-device transfer.</p>
 
         <h2>4. Device Sensors (Pocket Drift)</h2>
-        <p><strong>Pocket Drift</strong> reads the device's gravity or accelerometer sensor locally in real time solely to steer the vehicle in Road Drive mode. Sensor readings are never recorded, stored, or transmitted off your device.</p>
+        <p><strong>Pocket Drift</strong> reads the device's gravity or accelerometer sensor locally in real time solely to steer the vehicle in Road Drive mode. Raw sensor readings are never recorded, stored, or transmitted off your device.</p>
 
-        <h2>5. Data Retention &amp; Deletion</h2>
-        <p>Locally saved progress remains on your device until you use the in-game reset option, clear the app's storage in Android Settings, or uninstall the game. Purchase records and refund requests are managed through your Google Play account.</p>
+        <h2>5. Data Retention, Deletion &amp; Purchase Restoration</h2>
+        <ul class="feature-list">
+          <li><strong>Gameplay progress:</strong> Remains on your device until you use an in-game reset option, clear the app's storage in Android Settings, or uninstall the game.</li>
+          <li><strong>Purchased items:</strong> Resetting local gameplay progress or uninstalling a game does not cancel eligible non-consumable purchases. You can restore eligible purchases through Google Play using the same purchasing account.</li>
+          <li><strong>Refunds &amp; billing records:</strong> Managed through Google Play and our purchase support process. You can request help with a purchase by emailing <a href="mailto:support@flaminghawkstudios.com">support@flaminghawkstudios.com</a>.</li>
+          <li><strong>Support emails:</strong> Retained only as long as needed to resolve your enquiry and meet applicable legal or accounting obligations (such as refund records), and deleted on request where no legal retention duty applies.</li>
+        </ul>
 
         <h2>6. Children's Privacy</h2>
-        <p>Flaming Hawk Studios does not knowingly collect personal information from children under 13 (or the applicable minimum age in your jurisdiction). Parents and guardians can enable purchase authentication controls directly in the Google Play Store app.</p>
+        <p>Flaming Hawk Studios Ltd. does not knowingly collect personal information from children under 13 (or the applicable minimum age in your jurisdiction). If you believe a child has sent us personal information (for example, by email), please contact <a href="mailto:privacy@flaminghawkstudios.com">privacy@flaminghawkstudios.com</a> so we can delete it. Parents and guardians can enable purchase authentication controls directly in the Google Play Store app.</p>
 
-        <h2>7. Changes &amp; Contact</h2>
-        <p>If future updates introduce additional online features, ads, or cloud saves, this Privacy Policy will be updated at this URL prior to release. Questions or purchase-support enquiries? Email <a href="mailto:privacy@flaminghawkstudios.com">privacy@flaminghawkstudios.com</a> or <a href="mailto:flaminghawkstudios@gmail.com">flaminghawkstudios@gmail.com</a>.</p>
+        <h2>7. If You Email Us</h2>
+        <p>When you contact <a href="mailto:support@flaminghawkstudios.com">support@flaminghawkstudios.com</a> or <a href="mailto:privacy@flaminghawkstudios.com">privacy@flaminghawkstudios.com</a>, we receive your email address, message contents, and any order references or attachments you choose to include. We use that information solely to reply to you, provide support, process purchase/refund queries, or fulfil a privacy request (legitimate interests / performing support requested by you / legal obligation). Depending on where you live (including under UK GDPR), you may have rights to access, correct, or erase personal data you have sent us, or to raise a concern with the UK Information Commissioner's Office (<a href="https://ico.org.uk" target="_blank" rel="noopener noreferrer">ico.org.uk</a>).</p>
+
+        <h2>8. Changes &amp; Contact</h2>
+        <p>If future updates introduce additional online features, ads, or cloud saves, this Privacy Policy will be updated at this URL prior to release. For privacy enquiries, email <a href="mailto:privacy@flaminghawkstudios.com">privacy@flaminghawkstudios.com</a>. For game support or purchase enquiries, email <a href="mailto:support@flaminghawkstudios.com">support@flaminghawkstudios.com</a>.</p>
       </article>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>&copy; 2026 Flaming Hawk Studios. Passionate about mobile games &amp; mobile applications.</div>
+      <div>&copy; 2026 Flaming Hawk Studios Ltd. Passionate about mobile games &amp; mobile applications.</div>
       <div class="footer-links">
         <a href="./">Home</a>
-        <a href="./#games">Mobile Games</a>
-        <a href="./games-privacy-policy.html">Games Privacy</a>
+        <a href="./#releases">RCC Suite</a>
+        <a href="./#games">Games</a>
         <a href="./privacy-policy.html">RCC Privacy</a>
+        <a href="./games-privacy-policy.html">Games Privacy</a>
+        <a href="mailto:support@flaminghawkstudios.com">support@flaminghawkstudios.com</a>
       </div>
     </div>
   </footer>
